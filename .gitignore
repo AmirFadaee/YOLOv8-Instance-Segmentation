@@ -1,0 +1,27 @@
+﻿# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# YOLO Model Weights
+*.pt
+*.onnx
+*.engine
+
+# Generated Outputs
+outputs/
+*.mp4
+*.avi
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
